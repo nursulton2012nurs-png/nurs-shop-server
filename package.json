@@ -1,0 +1,17 @@
+{
+  "name": "firestorm-battle-royale",
+  "version": "1.0.0",
+  "description": "Firestorm - a browser battle royale shooter with a mobile-shooter HUD, running on a local server. Zero dependencies.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js 8080",
+    "test": "node tools/test-all.mjs",
+    "test:verbose": "node tools/test-all.mjs -v",
+    "test:sim": "node tools/test-sim.mjs 3 23",
+    "test:balance": "node tools/test-balance.mjs 10",
+    "test:diag": "node tools/test-diag.mjs 400"
+  },
+  "engines": { "node": ">=16" },
+  "private": true
+}
